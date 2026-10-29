@@ -28,7 +28,7 @@ You can go a long way with KDE, Ghostty, VS Code, and Firefox.
 * [Ghostty](./ghostty)
 * Firefox: `about:config`, `ui.key.accelKey` = `91`, restart the app
 * Thunderbird: Settings -> General -> Config Editor, `ui.key.accelKey` = `91`, restart the app
-* Visual Studio Code: someone has already done the hard work for us with the [VSCode Default Keybindings](https://marketplace.visualstudio.com/items?itemName=jbro.vscode-default-keybindings) extension
+* [Visual Studio Code](./vscode)
 * [Web apps](./cmdwise-web)
 
 ## Why superdextrous apps instead of a macOS key remapper
