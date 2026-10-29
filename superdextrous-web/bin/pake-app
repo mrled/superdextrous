@@ -1,13 +1,8 @@
-#!/usr/bin/env python3
-"""Run pakeapps, including through external symlinks."""
+#!/usr/bin/env node
+'use strict';
 
-import os
-import sys
-from importlib import import_module
-
-sys.path.insert(
-    0, os.path.join(os.path.dirname(os.path.dirname(os.path.realpath(__file__))), 'lib')
-)
-
-if __name__ == '__main__':
-    sys.exit(import_module('pakeapps.cli').main())
+// Resolve the real launcher location, including external symlinks.
+const path = require('node:path');
+const fs = require('node:fs');
+const root = path.dirname(path.dirname(fs.realpathSync(__filename)));
+process.exitCode = require(path.join(root, 'lib/pakeapps/cli.cjs')).main();

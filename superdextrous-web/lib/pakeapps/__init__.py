@@ -1,1 +1,0 @@
-"""Pake app generation helpers."""

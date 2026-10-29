@@ -1,0 +1,23 @@
+{
+  "name": "superdextrous-web",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Generate Pake web apps with Mac-style editing shortcuts",
+  "engines": {
+    "node": ">=22"
+  },
+  "bin": {
+    "pake-app": "bin/pake-app"
+  },
+  "files": [
+    "bin/pake-app",
+    "lib/pakeapps/*.cjs",
+    "lib/pakeapps/*.js"
+  ],
+  "scripts": {
+    "test": "node --test lib/pakeapps/tests/*.test.cjs"
+  },
+  "dependencies": {
+    "cross-spawn": "^7.0.6"
+  }
+}

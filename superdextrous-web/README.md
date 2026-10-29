@@ -1,7 +1,26 @@
 # pake-app
 
 Generate Pake apps with Mac-style editing shortcuts.
-The symlink-safe shim lives in `superdextrous-web/bin/pake-app`; Python needs no extra packages.
+Requires Node >=22. Install the CLI into a user-owned prefix:
+
+```sh
+cd superdextrous-web
+npm install
+npm install --global --prefix "$HOME/.local" "$PWD"
+export PATH="$HOME/.local/bin:$PATH"
+```
+
+Add the PATH export to your shell startup file to keep it across sessions.
+This avoids the permission errors that `npm link` can encounter
+when npm's default global prefix is system-owned.
+If your default prefix is already writable, `npm link` also works.
+Neither approach requires `sudo`.
+
+Uses standard Node.js and npm, with `cross-spawn` for portable process launching.
+No Python, bundler, or alternative JavaScript runtime is needed.
+The installation makes the `pake-app` command available on PATH.
+The symlink-safe entry point also works directly as `superdextrous-web/bin/pake-app`
+from the repository root, without linking.
 
 ```sh
 pake-app https://mattermost.awful.club --name mattermost.awful.club \
@@ -59,6 +78,6 @@ Command means Meta/Super; Option means Alt.
 ## Tests
 
 ```sh
-python3 -m unittest discover -s superdextrous-web/lib/pakeapps/tests -v
-node --test superdextrous-web/lib/pakeapps/tests/*.test.cjs
+cd superdextrous-web
+npm test
 ```
