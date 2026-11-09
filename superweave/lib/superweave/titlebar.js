@@ -7,7 +7,7 @@
   if (!appWindow?.toggleMaximize) return;
 
   // Avoid repeating on same-origin navigation; do not persist across app sessions.
-  const marker = "pake-app.titlebar-refreshed";
+  const marker = "superweave.titlebar-refreshed";
   try { if (sessionStorage.getItem(marker)) return; } catch (_) {}
 
   const delay = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
@@ -23,5 +23,5 @@
   await appWindow.toggleMaximize();
   try { sessionStorage.setItem(marker, "1"); } catch (_) {}
 })().catch((error) => {
-  console.warn("[pake-app] titlebar refresh failed; try manual maximize/restore or XWayland", error);
+  console.warn("[superweave] titlebar refresh failed; try manual maximize/restore or XWayland", error);
 });

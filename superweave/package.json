@@ -1,8 +1,8 @@
 {
-  "name": "superdextrous-web",
+  "name": "superweave",
   "version": "1.0.0",
   "private": true,
-  "description": "Generate Pake web apps with Mac-style editing shortcuts",
+  "description": "Generate desktop web apps with Super-key editing shortcuts",
   "engines": {
     "node": ">=22"
   },

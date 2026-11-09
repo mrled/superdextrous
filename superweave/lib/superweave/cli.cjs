@@ -6,7 +6,7 @@ const path = require('node:path');
 const { parseArgs } = require('node:util');
 const { sync: spawnSync } = require('cross-spawn');
 
-const HELP = `Usage: pake-app <url> --name <name> --output <directory> [options]
+const HELP = `Usage: superweave <url> --name <name> --output <directory> [options]
 
 Generate a Pake app configuration and optionally build it.
 
@@ -184,7 +184,7 @@ function main(argv = process.argv.slice(2), overrides = {}) {
     if (result.signal) return 128 + (os.constants.signals[result.signal] ?? 1);
     return result.status ?? 1;
   } catch (error) {
-    stderr.write(`pake-app: error: ${error.message}\n`);
+    stderr.write(`superweave: error: ${error.message}\n`);
     return 2;
   }
 }

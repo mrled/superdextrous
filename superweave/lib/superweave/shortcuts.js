@@ -12,7 +12,7 @@
     if (document.hidden) commandKeys.clear();
   });
 
-  const warn = (action) => console.warn(`[pake-app] ${action} unavailable; try native Ctrl shortcuts`);
+  const warn = (action) => console.warn(`[superweave] ${action} unavailable; try native Ctrl shortcuts`);
   const consume = (event) => {
     event.preventDefault();
     event.stopImmediatePropagation();

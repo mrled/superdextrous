@@ -9,7 +9,7 @@ const { main } = require('../cli.cjs');
 const launcher = path.resolve(__dirname, '../../../bin/superweave');
 
 function setup(t) {
-  const root = fs.mkdtempSync(path.join(os.tmpdir(), 'pake-cli-test-'));
+  const root = fs.mkdtempSync(path.join(os.tmpdir(), 'superweave-cli-test-'));
   t.after(() => fs.rmSync(root, { recursive: true, force: true }));
   const shortcuts = path.join(root, 'source.js');
   const titlebar = path.join(root, 'titlebar-source.js');
@@ -285,7 +285,7 @@ test('missing requested titlebar source fails before writing any generated files
 test('help works without required arguments or filesystem changes', (t) => {
   const f = setup(t);
   assert.equal(main(['--help'], f.overrides), 0);
-  assert.match(f.stdout(), /Usage: pake-app/);
+  assert.match(f.stdout(), /Usage: superweave/);
   assert.equal(fs.existsSync(f.output), false);
 });
 

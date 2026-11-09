@@ -1,6 +1,6 @@
-# pake-app
+# superweave
 
-Generate Pake apps with Mac-style editing shortcuts.
+Generate desktop web apps with Super-key editing shortcuts.
 Requires Node >=22. Install the CLI into a user-owned prefix:
 
 ```sh
