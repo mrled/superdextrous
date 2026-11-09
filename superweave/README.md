@@ -23,10 +23,10 @@ The symlink-safe entry point also works directly as `superweave/bin/superweave`
 from the repository root, without linking.
 
 ```sh
-superweave https://mattermost.awful.club --name mattermost.awful.club \
-  --output ~/Applications/mattermost.awful.club --force
+superweave https://mattermost.example.com --name mattermost.example.com \
+  --output ~/Applications/mattermost.example.com --force
 
-~/Applications/mattermost.awful.club/mattermost-awful-club-binary
+~/Applications/mattermost.example.com/mattermost-example-com-binary
 ```
 
 - Uses `pake` on PATH, otherwise `npx pake-cli` (may download/prompt).
