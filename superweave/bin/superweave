@@ -5,4 +5,4 @@
 const path = require('node:path');
 const fs = require('node:fs');
 const root = path.dirname(path.dirname(fs.realpathSync(__filename)));
-process.exitCode = require(path.join(root, 'lib/pakeapps/cli.cjs')).main();
+process.exitCode = require(path.join(root, 'lib/superweave/cli.cjs')).main();

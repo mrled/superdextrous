@@ -6,7 +6,7 @@ const path = require('node:path');
 const { spawnSync } = require('node:child_process');
 const { main } = require('../cli.cjs');
 
-const launcher = path.resolve(__dirname, '../../../bin/pake-app');
+const launcher = path.resolve(__dirname, '../../../bin/superweave');
 
 function setup(t) {
   const root = fs.mkdtempSync(path.join(os.tmpdir(), 'pake-cli-test-'));
@@ -334,7 +334,7 @@ for (const externalSymlink of [false, true]) {
     const f = setup(t);
     let entry = launcher;
     if (externalSymlink) {
-      entry = path.join(f.root, 'pake-app');
+      entry = path.join(f.root, 'superweave');
       fs.symlinkSync(launcher, entry);
     }
     const result = spawnSync(process.execPath, [entry, ...f.args, '--generate-only'], {

@@ -4,7 +4,7 @@ Generate Pake apps with Mac-style editing shortcuts.
 Requires Node >=22. Install the CLI into a user-owned prefix:
 
 ```sh
-cd superdextrous-web
+cd superweave
 npm install
 npm install --global --prefix "$HOME/.local" "$PWD"
 export PATH="$HOME/.local/bin:$PATH"
@@ -18,12 +18,12 @@ Neither approach requires `sudo`.
 
 Uses standard Node.js and npm, with `cross-spawn` for portable process launching.
 No Python, bundler, or alternative JavaScript runtime is needed.
-The installation makes the `pake-app` command available on PATH.
-The symlink-safe entry point also works directly as `superdextrous-web/bin/pake-app`
+The installation makes the `superweave` command available on PATH.
+The symlink-safe entry point also works directly as `superweave/bin/superweave`
 from the repository root, without linking.
 
 ```sh
-pake-app https://mattermost.awful.club --name mattermost.awful.club \
+superweave https://mattermost.awful.club --name mattermost.awful.club \
   --output ~/Applications/mattermost.awful.club --force
 
 ~/Applications/mattermost.awful.club/mattermost-awful-club-binary
@@ -37,7 +37,7 @@ pake-app https://mattermost.awful.club --name mattermost.awful.club \
   Regenerate after moving the output directory; injection paths are absolute.
 - `--targets rpm` / `--targets appimage` or `--bundle` enables Linux packaging.
   RPMs can inherit restrictive cached asset modes; raw executables avoid that issue.
-- See `pake-app --help` for icon, size, identifier, and activation options.
+- See `superweave --help` for icon, size, identifier, and activation options.
   Desktop launcher entries are not installed automatically.
 
 ## Shortcuts
@@ -78,6 +78,6 @@ Command means Meta/Super; Option means Alt.
 ## Tests
 
 ```sh
-cd superdextrous-web
+cd superweave
 npm test
 ```

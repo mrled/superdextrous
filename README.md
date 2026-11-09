@@ -29,7 +29,7 @@ You can go a long way with KDE, Ghostty, VS Code, and Firefox.
 * Firefox: `about:config`, `ui.key.accelKey` = `91`, restart the app
 * Thunderbird: Settings -> General -> Config Editor, `ui.key.accelKey` = `91`, restart the app
 * [Visual Studio Code](./vscode)
-* [Web apps](./superdextrous-web)
+* [Web apps](./superweave)
 
 ## Why superdextrous apps instead of a macOS key remapper
 

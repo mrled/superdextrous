@@ -7,15 +7,15 @@
     "node": ">=22"
   },
   "bin": {
-    "pake-app": "bin/pake-app"
+    "superweave": "bin/superweave"
   },
   "files": [
-    "bin/pake-app",
-    "lib/pakeapps/*.cjs",
-    "lib/pakeapps/*.js"
+    "bin/superweave",
+    "lib/superweave/*.cjs",
+    "lib/superweave/*.js"
   ],
   "scripts": {
-    "test": "node --test lib/pakeapps/tests/*.test.cjs"
+    "test": "node --test lib/superweave/tests/*.test.cjs"
   },
   "dependencies": {
     "cross-spawn": "^7.0.6"
