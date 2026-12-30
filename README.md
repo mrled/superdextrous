@@ -26,8 +26,7 @@ You can go a long way with KDE, Ghostty, VS Code, and Firefox.
 
 * [KDE](./kde)
 * [Ghostty](./ghostty)
-* Firefox: `about:config`, `ui.key.accelKey` = `91`, restart the app
-* Thunderbird: Settings -> General -> Config Editor, `ui.key.accelKey` = `91`, restart the app
+* [Firefox and Thunrderbird](./mozilla)
 * [Visual Studio Code](./vscode)
 * [Web apps](./superweave)
 
